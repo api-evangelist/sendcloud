@@ -1,4 +1,4 @@
-# Sendcloud (sendcloud)
+# Sendcloud
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,477 +66,280 @@
 
 Sendcloud is Europe's leading shipping platform for e-commerce, headquartered in Eindhoven, Netherlands. The platform connects 30,000+ merchants to 160+ carriers (DHL, DPD, UPS, GLS, FedEx, PostNL, bpost, La Poste, Royal Mail, Hermes, and many more) and 100+ commerce / WMS / marketplace integrations across the UK, Netherlands, Belgium, France, Germany, Austria, Italy, and Spain. The Sendcloud APIs cover the full fulfillment lifecycle — Orders, Ship an Order, Shipments, Service Points, Parcel Tracking, Parcel Documents, Returns, Event Subscriptions, Webhooks, Integrations, Analytics, and Reporting — over a versioned v2 / v3 REST surface on https://panel.sendcloud.sc, authenticated with HTTP Basic (public + private key) or OAuth 2.0 client credentials.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sendcloud/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sendcloud/refs/heads/main/apis.yml)
+**Areas:** Shipping · Logistics · E-Commerce · Carrier · Labels · Returns · Tracking · Europe · A2A
 
-## Scope
+## Sendcloud on APIs.io
 
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Sendcloud is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sendcloud/](https://apis.io/providers/sendcloud/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (26)
 
-- Shipping
-- Logistics
-- Ecommerce
-- Carriers
-- Labels
-- Returns
-- Tracking
-- Europe
+- [Sendcloud Address API](https://apis.io/apis/sendcloud/sendcloud-address-api/) — The Address API from Sendcloud — 1 operation(s) for address.
+- [Sendcloud Analytics API](https://apis.io/apis/sendcloud/sendcloud-analytics-api/) — The Analytics API from Sendcloud — 2 operation(s) for analytics.
+- [Sendcloud Broadcast API](https://apis.io/apis/sendcloud/sendcloud-broadcast-api/) — The Broadcast API from Sendcloud — 1 operation(s) for broadcast.
+- [Sendcloud Connections API](https://apis.io/apis/sendcloud/sendcloud-connections-api/) — The Connections API from Sendcloud — 2 operation(s) for connections.
+- [Sendcloud Customs Documents Download API](https://apis.io/apis/sendcloud/sendcloud-customs-documents-download-api/) — The Customs Documents Download API from Sendcloud — 2 operation(s) for customs documents download.
+- [Sendcloud Exception logs API](https://apis.io/apis/sendcloud/sendcloud-exception-logs-api/) — Integration exception logs API
+- [Sendcloud Integrations API](https://apis.io/apis/sendcloud/sendcloud-integrations-api/) — The Integrations API from Sendcloud — 6 operation(s) for integrations.
+- [Sendcloud Label Download API](https://apis.io/apis/sendcloud/sendcloud-label-download-api/) — The Label Download API from Sendcloud — 4 operation(s) for label download.
+- [Sendcloud Labels API](https://apis.io/apis/sendcloud/sendcloud-labels-api/) — The Labels API from Sendcloud — 2 operation(s) for labels.
+- [Sendcloud Orders API](https://apis.io/apis/sendcloud/sendcloud-orders-api/) — OrderAPI
+- [Sendcloud Parcel Documents API](https://apis.io/apis/sendcloud/sendcloud-parcel-documents-api/) — The Parcel Documents API from Sendcloud — 2 operation(s) for parcel documents.
+- [Sendcloud Parcel Tracking API](https://apis.io/apis/sendcloud/sendcloud-parcel-tracking-api/) — The Parcel Tracking API from Sendcloud — 2 operation(s) for parcel tracking.
+- [Sendcloud Parcels API](https://apis.io/apis/sendcloud/sendcloud-parcels-api/) — Get insights about parcels
+- [Sendcloud Products API](https://apis.io/apis/sendcloud/sendcloud-products-api/) — Get insights about products
+- [Sendcloud Reporting API](https://apis.io/apis/sendcloud/sendcloud-reporting-api/) — Generate data exports and reports.
+- [Sendcloud Returns API](https://apis.io/apis/sendcloud/sendcloud-returns-api/) — The Returns API from Sendcloud — 6 operation(s) for returns.
+- [Sendcloud Service Points API](https://apis.io/apis/sendcloud/sendcloud-service-points-api/) — Service Points API
+- [Sendcloud Ship an Order API](https://apis.io/apis/sendcloud/sendcloud-ship-an-order-api/) — OrderLabelAPI
+- [Sendcloud Shipments API](https://apis.io/apis/sendcloud/sendcloud-shipments-api/) — Shipments API
+- [Sendcloud Subscriptions API](https://apis.io/apis/sendcloud/sendcloud-subscriptions-api/) — The Subscriptions API from Sendcloud — 2 operation(s) for subscriptions.
+- [Sendcloud Tracking API](https://apis.io/apis/sendcloud/sendcloud-tracking-api/) — The Tracking API from Sendcloud — 1 operation(s) for tracking.
+- [Sendcloud Transit times API](https://apis.io/apis/sendcloud/sendcloud-transit-times-api/) — Get insights about average transit times per carriers and shipping methods
+- [Sendcloud User Carriers and Shipping Methods API](https://apis.io/apis/sendcloud/sendcloud-user-carriers-and-shipping-methods-api/) — Get list of carriers and shipping methods a user ever used
+- [Sendcloud Events API](https://apis.io/apis/sendcloud/sendcloud-events-api/) — The Events API from Sendcloud — 0 operation(s) for events.
+- [Sendcloud Webhooks API](https://apis.io/apis/sendcloud/sendcloud-webhooks-api/) — The Webhooks API from Sendcloud — 0 operation(s) for webhooks.
+- [Sendcloud O Auth2 API](https://apis.io/apis/sendcloud/sendcloud-oauth2-api/) — The OAuth2 API from Sendcloud — 1 operation(s) for oauth2.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Arazzo workflows (12)
+
+Multi-step workflows that chain operations into a business task.
+
+- [Sendcloud Announce a Shipment and Get its Return Portal URL](https://apis.io/arazzos/sendcloud/sendcloud-announce-shipment-return-portal-workflow/)
+- [Sendcloud Announce a Shipment with Label](https://apis.io/arazzos/sendcloud/sendcloud-announce-shipment-with-label-workflow/)
+- [Sendcloud Bulk Print Labels for Recent Parcels](https://apis.io/arazzos/sendcloud/sendcloud-bulk-print-labels-workflow/)
+- [Sendcloud Cancel a Shipment with Confirmation](https://apis.io/arazzos/sendcloud/sendcloud-cancel-shipment-workflow/)
+- [Sendcloud Create a Parcel and Fetch its Label](https://apis.io/arazzos/sendcloud/sendcloud-create-parcel-fetch-label-workflow/)
+- [Sendcloud Create a Parcel and Get its Return Portal URL](https://apis.io/arazzos/sendcloud/sendcloud-create-parcel-return-portal-workflow/)
+- [Sendcloud Create a Parcel and Track its Shipment](https://apis.io/arazzos/sendcloud/sendcloud-create-parcel-track-shipment-workflow/)
+- [Sendcloud Create a Return and Cancel It If Cancellable](https://apis.io/arazzos/sendcloud/sendcloud-create-return-cancel-if-cancellable-workflow/)
+- [Sendcloud Register an External Parcel and Track It](https://apis.io/arazzos/sendcloud/sendcloud-register-external-parcel-track-workflow/)
+- [Sendcloud Ship an Order Asynchronously and Poll the Parcel](https://apis.io/arazzos/sendcloud/sendcloud-ship-order-async-poll-parcel-workflow/)
+- [Sendcloud Ship an Order Synchronously and Track It](https://apis.io/arazzos/sendcloud/sendcloud-ship-order-sync-track-workflow/)
+- [Sendcloud Validate and Create a Return](https://apis.io/arazzos/sendcloud/sendcloud-validate-create-return-workflow/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [sendcloud](https://apis.io/servers/sendcloud/sendcloud/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sendcloud Agentic Access](https://apis.io/agentic-access/sendcloud/sendcloud-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [DeliveryOption](https://apis.io/schemas/sendcloud/sendcloud-deliveryoption/)
+- [Sendcloud Order](https://apis.io/schemas/sendcloud/sendcloud-order/)
+- [Sendcloud ParcelTrackingCreateRequest](https://apis.io/schemas/sendcloud/sendcloud-parceltrackingcreaterequest/)
+- [Sendcloud ParcelTrackingResponse](https://apis.io/schemas/sendcloud/sendcloud-parceltrackingresponse/)
+- [Price Object](https://apis.io/schemas/sendcloud/sendcloud-price/)
+- [Return Object](https://apis.io/schemas/sendcloud/sendcloud-return/)
+- [Service Point Search Result](https://apis.io/schemas/sendcloud/sendcloud-servicepoint/)
+- [Service Point Address](https://apis.io/schemas/sendcloud/sendcloud-servicepointaddress/)
+- [Service Point](https://apis.io/schemas/sendcloud/sendcloud-servicepointdetail/)
+
+#### JSON Structure (2)
+
+Data models expressed in JSON Structure.
+
+- [Sendcloud Return Structure](https://apis.io/json-structure/sendcloud/sendcloud-return-structure/)
+- [Sendcloud Shipment Structure](https://apis.io/json-structure/sendcloud/sendcloud-shipment-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sendcloud Context](https://apis.io/jsonld/sendcloud/sendcloud-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Sendcloud API Vocabulary](https://apis.io/vocabularies/sendcloud/sendcloud-vocabulary/)
 
-## Timestamps
+#### Examples (3)
+
+Example requests and responses.
+
+- [Sendcloud Announce Shipment Example](https://apis.io/examples/sendcloud/sendcloud-announce-shipment-example/)
+- [Sendcloud Create Return Example](https://apis.io/examples/sendcloud/sendcloud-create-return-example/)
+- [Sendcloud List Service Points Example](https://apis.io/examples/sendcloud/sendcloud-list-service-points-example/)
 
-- **Created:** 2026-05-25
-- **Modified:** 2026-05-25
+#### Collections (64)
 
-## APIs
+Postman and Open Collection request collections.
 
-### Sendcloud Shipments API v3
+- [Shipments Address API](https://apis.io/collections/sendcloud/open-sendcloud-address-api/)
+- [Shipments Address Analytics API](https://apis.io/collections/sendcloud/open-sendcloud-analytics-api/)
+- [Shipments Address Broadcast API](https://apis.io/collections/sendcloud/open-sendcloud-broadcast-api/)
+- [Shipments Address Connections API](https://apis.io/collections/sendcloud/open-sendcloud-connections-api/)
+- [Shipments Address Customs Documents Download API](https://apis.io/collections/sendcloud/open-sendcloud-customs-documents-download-api/)
+- [Shipments Address Exception logs API](https://apis.io/collections/sendcloud/open-sendcloud-exception-logs-api/)
+- [Shipments Address Integrations API](https://apis.io/collections/sendcloud/open-sendcloud-integrations-api/)
+- [Shipments Address Label Download API](https://apis.io/collections/sendcloud/open-sendcloud-label-download-api/)
+- [Shipments Address Labels API](https://apis.io/collections/sendcloud/open-sendcloud-labels-api/)
+- [Shipments Address OAuth2 API](https://apis.io/collections/sendcloud/open-sendcloud-oauth2-api/)
+- [Shipments Address Orders API](https://apis.io/collections/sendcloud/open-sendcloud-orders-api/)
+- [Shipments Address Parcel Documents API](https://apis.io/collections/sendcloud/open-sendcloud-parcel-documents-api/)
+- [Shipments Address Parcel Tracking API](https://apis.io/collections/sendcloud/open-sendcloud-parcel-tracking-api/)
+- [Shipments Address Parcels API](https://apis.io/collections/sendcloud/open-sendcloud-parcels-api/)
+- [Shipments Address Products API](https://apis.io/collections/sendcloud/open-sendcloud-products-api/)
+- [Shipments Address Reporting API](https://apis.io/collections/sendcloud/open-sendcloud-reporting-api/)
+- [Shipments Address Returns API](https://apis.io/collections/sendcloud/open-sendcloud-returns-api/)
+- [Shipments Address Service Points API](https://apis.io/collections/sendcloud/open-sendcloud-service-points-api/)
+- [Shipments Address Ship an Order API](https://apis.io/collections/sendcloud/open-sendcloud-ship-an-order-api/)
+- [Shipments](https://apis.io/collections/sendcloud/open-sendcloud-shipments/)
+- [Address Shipments API](https://apis.io/collections/sendcloud/open-sendcloud-shipments-api/)
+- [Shipments Address Subscriptions API](https://apis.io/collections/sendcloud/open-sendcloud-subscriptions-api/)
+- [Shipments Address Tracking API](https://apis.io/collections/sendcloud/open-sendcloud-tracking-api/)
+- [Shipments Address Transit times API](https://apis.io/collections/sendcloud/open-sendcloud-transit-times-api/)
+- [Shipments Address User Carriers and Shipping Methods API](https://apis.io/collections/sendcloud/open-sendcloud-user-carriers-and-shipping-methods-api/)
+- …and 39 more published on APIs.io
 
-Create, announce, retrieve, and cancel outgoing shipments and their associated parcels on the Sendcloud platform. Supports synchronous and asynchronous announcement, shipping-rules-driven defaults, address validation, multicollo multi-parcel shipments, and return-portal generation across 160+ European carriers.
+#### Overlays (24)
 
-- **Human URL:** [https://sendcloud.dev/api/v3/shipments/](https://sendcloud.dev/api/v3/shipments/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
+OpenAPI overlays, including conversational phrasing for each operation.
 
-#### Tags
+- [Sendcloud Address Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-address-api-phrasing-overlay/)
+- [Sendcloud Analytics Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-analytics-api-phrasing-overlay/)
+- [Sendcloud Broadcast Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-broadcast-api-phrasing-overlay/)
+- [Sendcloud Connections Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-connections-api-phrasing-overlay/)
+- [Sendcloud Customs Documents Download Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-customs-documents-download-api-phrasing-overlay/)
+- [Sendcloud Exception Logs Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-exception-logs-api-phrasing-overlay/)
+- [Sendcloud Integrations Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-integrations-api-phrasing-overlay/)
+- [Sendcloud Label Download Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-label-download-api-phrasing-overlay/)
+- [Sendcloud Labels Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-labels-api-phrasing-overlay/)
+- [Sendcloud Oauth2 Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-oauth2-api-phrasing-overlay/)
+- [Sendcloud Orders Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-orders-api-phrasing-overlay/)
+- [Sendcloud Parcel Documents Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-parcel-documents-api-phrasing-overlay/)
+- [Sendcloud Parcel Tracking Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-parcel-tracking-api-phrasing-overlay/)
+- [Sendcloud Parcels Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-parcels-api-phrasing-overlay/)
+- [Sendcloud Products Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-products-api-phrasing-overlay/)
+- [Sendcloud Reporting Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-reporting-api-phrasing-overlay/)
+- [Sendcloud Returns Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-returns-api-phrasing-overlay/)
+- [Sendcloud Service Points Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-service-points-api-phrasing-overlay/)
+- [Sendcloud Ship An Order Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-ship-an-order-api-phrasing-overlay/)
+- [Sendcloud Shipments Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-shipments-api-phrasing-overlay/)
+- [Sendcloud Subscriptions Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-subscriptions-api-phrasing-overlay/)
+- [Sendcloud Tracking Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-tracking-api-phrasing-overlay/)
+- [Sendcloud Transit Times Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-transit-times-api-phrasing-overlay/)
+- [Sendcloud User Carriers And Shipping Methods Api Phrasing Overlay](https://apis.io/overlays/sendcloud/sendcloud-user-carriers-and-shipping-methods-api-phrasing-overlay/)
 
-- Shipping
-- Labels
-- Logistics
-- Carriers
+#### Governance rules (2)
 
-#### Properties
+Spectral rulesets for the provider's contracts.
 
-- [Documentation](https://sendcloud.dev/api/v3/shipments/)
-- [OpenAPI](https://sendcloud.dev/.openapi/v3/shipments/openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [OpenAPI](openapi/sendcloud-shipments-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-shipments.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-shipments.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [API Reference](https://sendcloud.dev/api/v3/shipments/create-and-announce-a-shipment-synchronously)
-- [JSON Structure](json-structure/sendcloud-shipment-structure.json)
-- [Example](examples/sendcloud-announce-shipment-example.json)
+- [Sendcloud — jsonschema rules](https://apis.io/rules/sendcloud/sendcloud-jsonschema-spectral-rules/)
+- [Sendcloud API Rules](https://apis.io/rules/sendcloud/sendcloud-rules/)
 
-### Sendcloud Orders API v3
+#### Security (3)
 
-Manage orders pulled in from connected commerce platforms and marketplaces. List, retrieve, update, and delete orders before converting them into shipments via the Ship an Order flow.
+Authentication, trust centre, and vulnerability disclosure.
 
-- **Human URL:** [https://sendcloud.dev/api/v3/orders/](https://sendcloud.dev/api/v3/orders/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
+- [Sendcloud Authentication](https://apis.io/security/sendcloud/sendcloud-authentication/)
+- [Sendcloud Domain Security](https://apis.io/security/sendcloud/sendcloud-domain-security/)
+- [Sendcloud Trust Center](https://apis.io/security/sendcloud/sendcloud-trust-center/)
 
-#### Tags
+#### OAuth scopes (1)
 
-- Orders
-- Ecommerce
+The permissions the API asks for.
 
-#### Properties
+- [Sendcloud Scopes](https://apis.io/scopes/sendcloud/sendcloud-scopes/)
 
-- [Documentation](https://sendcloud.dev/api/v3/orders/)
-- [OpenAPI](openapi/sendcloud-v3-orders-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-orders.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-orders.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/sendcloud-order-schema.json) — [JSON Schema](https://json-schema.org/specification)
+#### Plans and pricing (2)
 
-### Sendcloud Ship an Order API v3
+Published plans, tiers and prices.
 
-Composite v3 flow that turns an existing order into a shipment, requests a label, and returns a usable parcel in one call.
+- [Sendcloud Plans Pricing](https://apis.io/plans/sendcloud/sendcloud-plans-pricing/)
+- [Sendcloud Price Estimates](https://apis.io/plans/sendcloud/sendcloud-price-estimates/)
 
-- **Human URL:** [https://sendcloud.dev/api/v3/ship-an-order/](https://sendcloud.dev/api/v3/ship-an-order/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
+#### Rate limits (1)
 
-#### Tags
+Published request limits.
 
-- Orders
-- Shipping
-- Fulfillment
+- [Sendcloud Rate Limits](https://apis.io/rate-limits/sendcloud/sendcloud-rate-limits/)
 
-#### Properties
+#### FinOps (1)
 
-- [Documentation](https://sendcloud.dev/api/v3/ship-an-order/)
-- [OpenAPI](openapi/sendcloud-v3-ship-an-order-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-ship-an-order.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-ship-an-order.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+What the API costs to run, by operation.
 
-### Sendcloud Returns API v3
+- [Sendcloud Finops](https://apis.io/finops/sendcloud/sendcloud-finops/)
 
-Create, validate, list, announce, and cancel return shipments. Supports drop-off at service point, in-store, home pickup, and postbox delivery options across European carriers.
+## Where to find this API
 
-- **Human URL:** [https://sendcloud.dev/api/v3/returns/](https://sendcloud.dev/api/v3/returns/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-#### Tags
-
-- Returns
-- Reverse Logistics
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/returns/)
-- [OpenAPI](openapi/sendcloud-v3-returns-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-returns.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-returns.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/sendcloud-return-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/sendcloud-deliveryoption-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/sendcloud-return-structure.json)
-- [Example](examples/sendcloud-create-return-example.json)
-
-### Sendcloud Service Points API v3
-
-Look up parcel-shop, locker, and post-office drop-off / pickup locations across 160+ European carriers, filter by country, postcode, carrier, and radius, and check service-point availability.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/service-points/](https://sendcloud.dev/api/v3/service-points/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Service Points
-- Carriers
-- Last Mile
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/service-points/)
-- [OpenAPI](openapi/sendcloud-v3-service-points-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-service-points.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-service-points.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/sendcloud-servicepoint-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/sendcloud-servicepointdetail-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/sendcloud-servicepointaddress-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Example](examples/sendcloud-list-service-points-example.json)
-
-### Sendcloud Parcel Tracking API v3
-
-Retrieve normalised tracking information for a parcel by tracking number and register external parcels for Sendcloud's branded tracking experience and webhook notifications.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/parcel-tracking/](https://sendcloud.dev/api/v3/parcel-tracking/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Tracking
-- Last Mile
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/parcel-tracking/)
-- [OpenAPI](openapi/sendcloud-v3-parcel-tracking-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-parcel-tracking.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-parcel-tracking.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/sendcloud-parceltrackingresponse-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/sendcloud-parceltrackingcreaterequest-schema.json) — [JSON Schema](https://json-schema.org/specification)
-
-### Sendcloud Parcel Documents API v3
-
-Retrieve shipping labels, customs declarations (CN22 / CN23), commercial invoices, and QR codes for individual parcels or in batch.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/parcel-documents/](https://sendcloud.dev/api/v3/parcel-documents/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Labels
-- Customs
-- Documents
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/parcel-documents/)
-- [OpenAPI](openapi/sendcloud-v3-parcel-documents-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-parcel-documents.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-parcel-documents.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Webhooks API v3
-
-Outbound webhook delivery surface — parcel-status-changed, return-created and other typed events sent to merchant-configured HTTPS endpoints.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/webhooks/](https://sendcloud.dev/api/v3/webhooks/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Webhooks
-- Events
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/webhooks/)
-- [OpenAPI](openapi/sendcloud-v3-webhooks-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-webhooks.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-webhooks.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Event Subscriptions API v3
-
-Manage typed event subscriptions and webhook delivery connections — register endpoints, list subscriptions, and broadcast test events.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/event-subscriptions/](https://sendcloud.dev/api/v3/event-subscriptions/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Webhooks
-- Events
-- Subscriptions
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/event-subscriptions/)
-- [OpenAPI](openapi/sendcloud-v3-event-subscriptions-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-event-subscriptions.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-event-subscriptions.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Integrations API v3
-
-Manage connectors between Sendcloud and external commerce / WMS / marketplace platforms (Shopify, WooCommerce, Magento, Amazon, Etsy, etc.).
-
-- **Human URL:** [https://sendcloud.dev/api/v3/integrations/](https://sendcloud.dev/api/v3/integrations/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Integrations
-- Marketplaces
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/integrations/)
-- [OpenAPI](openapi/sendcloud-v3-integrations-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-integrations.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-integrations.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Analytics API v3
-
-Aggregated shipping spend, carrier mix, service-level performance, and return-rate analytics.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/analytics/](https://sendcloud.dev/api/v3/analytics/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Analytics
-- Reporting
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/analytics/)
-- [OpenAPI](openapi/sendcloud-v3-analytics-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-analytics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-analytics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Reporting API v3
-
-Per-shipment cost reports and billing line items for back-office reconciliation.
-
-- **Human URL:** [https://sendcloud.dev/api/v3/reporting/](https://sendcloud.dev/api/v3/reporting/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v3`
-
-#### Tags
-
-- Reporting
-- Billing
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v3/reporting/)
-- [OpenAPI](openapi/sendcloud-v3-reporting-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v3-reporting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v3-reporting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Parcels API v2
-
-Legacy v2 Parcels surface for announcing shipments and retrieving parcel state. Superseded by the v3 Shipments API; documented for migration paths.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/parcels/](https://sendcloud.dev/api/v2/parcels/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Parcels
-- Legacy
-- Shipping
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/parcels/)
-- [OpenAPI](openapi/sendcloud-v2-parcels-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-parcels.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-parcels.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Labels API v2
-
-Legacy v2 Labels surface for downloading the shipping label PDF / ZPL associated with a parcel. Superseded by the v3 Parcel Documents API.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/labels/](https://sendcloud.dev/api/v2/labels/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Labels
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/labels/)
-- [OpenAPI](openapi/sendcloud-v2-labels-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-labels.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-labels.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Tracking API v2
-
-Legacy v2 Tracking surface. Superseded by the v3 Parcel Tracking API.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/tracking/](https://sendcloud.dev/api/v2/tracking/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Tracking
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/tracking/)
-- [OpenAPI](openapi/sendcloud-v2-tracking-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-tracking.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-tracking.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Webhooks API v2
-
-Legacy v2 Webhooks surface. Superseded by the v3 Event Subscriptions API.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/webhooks/](https://sendcloud.dev/api/v2/webhooks/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Webhooks
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/webhooks/)
-- [OpenAPI](openapi/sendcloud-v2-webhooks-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-webhooks.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-webhooks.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Integrations API v2
-
-Legacy v2 Integrations surface managing connectors to commerce platforms.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/integrations/](https://sendcloud.dev/api/v2/integrations/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Integrations
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/integrations/)
-- [OpenAPI](openapi/sendcloud-v2-integrations-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-integrations.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-integrations.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Analytics API v2
-
-Legacy v2 Analytics surface exposing aggregated shipping metrics.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/analytics/](https://sendcloud.dev/api/v2/analytics/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Analytics
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/analytics/)
-- [OpenAPI](openapi/sendcloud-v2-analytics-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-analytics.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-analytics.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Reporting API v2
-
-Legacy v2 Reporting surface for shipment-level billing line items.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/reporting/](https://sendcloud.dev/api/v2/reporting/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Reporting
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/reporting/)
-- [OpenAPI](openapi/sendcloud-v2-reporting-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-reporting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-reporting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Sendcloud Parcel Documents API v2
-
-Legacy v2 Parcel Documents surface for retrieving labels and customs paperwork.
-
-- **Human URL:** [https://sendcloud.dev/api/v2/parcel-documents/](https://sendcloud.dev/api/v2/parcel-documents/)
-- **Base URL:** `https://panel.sendcloud.sc/api/v2`
-
-#### Tags
-
-- Documents
-- Customs
-- Legacy
-
-#### Properties
-
-- [Documentation](https://sendcloud.dev/api/v2/parcel-documents/)
-- [OpenAPI](openapi/sendcloud-v2-parcel-documents-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/sendcloud-v2-parcel-documents.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/sendcloud-v2-parcel-documents.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
 - [Website](https://www.sendcloud.com)
-- [Developer Portal](https://sendcloud.dev)
 - [Documentation](https://sendcloud.dev/docs/getting-started/)
-- [API Reference](https://sendcloud.dev/api/v3/)
-- [Getting Started](https://sendcloud.dev/docs/getting-started/)
-- [Quickstart](https://sendcloud.dev/docs/getting-started/)
-- [Authentication](https://sendcloud.dev/docs/getting-started/authentication/)
-- [Rate Limits](https://sendcloud.dev/docs/getting-started/rate-limits/)
-- [Pagination](https://sendcloud.dev/api/v3/pagination/)
-- [A P I Version Guide](https://sendcloud.dev/docs/getting-started/api-version-guide/)
-- [Migration Guide](https://sendcloud.dev/docs/getting-started/migration-guidelines-for-api-v3/)
-- [Changelog](https://sendcloud.dev/api/v3/changelog/)
-- [Changelog](https://sendcloud.dev/api/v2/changelog/)
-- [Glossary](https://sendcloud.dev/docs/getting-started/glossary/)
-- [Postman](https://sendcloud.dev/docs/getting-started/postman/) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Getting started](https://sendcloud.dev/docs/getting-started/)
+- [API reference](https://sendcloud.dev/api/v3/)
 - [Pricing](https://www.sendcloud.com/pricing/)
-- [Blog](https://www.sendcloud.com/blog/)
 - [Support](https://support.sendcloud.com/)
-- [Release Notes](https://releaselog.sendcloud.com/)
-- [GitHub Organization](https://github.com/Sendcloud)
-- [LinkedIn](https://www.linkedin.com/company/sendcloud/)
-- [L L Ms Txt](https://sendcloud.dev/llms.txt)
-- [Spectral Rules](rules/sendcloud-rules.yml)
-- [Vocabulary](vocabulary/sendcloud-vocabulary.yml)
-- [JSON-LD](json-ld/sendcloud-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Plans](plans/sendcloud-plans-pricing.yml)
-- [Rate Limits](rate-limits/sendcloud-rate-limits.yml)
-- [Fin Ops](finops/sendcloud-finops.yml)
-- [SDK](https://github.com/Sendcloud/SendCloud-API-PHP-Wrapper)
-- [SDK](https://github.com/Sendcloud/api-integration-example)
-- [Integration](https://github.com/Sendcloud/prestashop-thirtybees-module)
-- [Integration](https://github.com/Sendcloud/sendcloud)
-- [Integration](https://github.com/Sendcloud/salesforce-b2c-commerce-cartridge)
-- [Integration](https://github.com/Sendcloud/spp-integration-example)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Solutions](undefined)
-- [Integrations](https://www.sendcloud.com/integrations/)
+- [Changelog](https://sendcloud.dev/api/v3/changelog/)
+- [Blog](https://www.sendcloud.com/blog/)
+- [GitHub](https://github.com/Sendcloud)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 66.7** — exemplar · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.0 |
+| Contract quality | 71.8 |
+| Contract governance | 27.3 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 69.0 |
+| Access clarity | 50.0 |
+
+**Agent readiness 48.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
+| MCP Server | platform (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | yes |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | near-conformant (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 32.5** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sendcloud/](https://apis.io/providers/sendcloud/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sendcloud: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sendcloud/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
