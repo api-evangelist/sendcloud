@@ -122,6 +122,12 @@ Multi-step workflows that chain operations into a business task.
 - [Sendcloud Ship an Order Synchronously and Track It](https://apis.io/arazzos/sendcloud/sendcloud-ship-order-sync-track-workflow/)
 - [Sendcloud Validate and Create a Return](https://apis.io/arazzos/sendcloud/sendcloud-validate-create-return-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sendcloud Webhooks](https://apis.io/asyncapis/sendcloud/sendcloud-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -287,22 +293,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://support.sendcloud.com/)
 - [Changelog](https://sendcloud.dev/api/v3/changelog/)
 - [Blog](https://www.sendcloud.com/blog/)
+- [Security](https://www.sendcloud.com/security/)
+- [Compliance](https://trust.sendcloud.com/)
+- [Terms of service](https://www.sendcloud.com/terms-conditions/)
+- [Privacy policy](https://www.sendcloud.com/privacy-policy/)
 - [GitHub](https://github.com/Sendcloud)
+- [Status](https://status.sendcloud.com/)
 
 ## API Evangelist rating
 
-**Kin Score 66.7** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 67.9** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 80.0 |
-| Contract quality | 71.8 |
+| Contract quality | 83.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 50.0 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 50.0 |
+| Access clarity | 46.8 |
 
-**Agent readiness 48.8** — agent-ready (gated down from agent-native)
+**Agent readiness 48.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -315,7 +326,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -327,8 +338,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 32.5** — Telecommunications
+**Regulatory alignment 27.5** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sendcloud/](https://apis.io/providers/sendcloud/).
 
